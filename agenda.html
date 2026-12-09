@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agenda tu Cita — Orion Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="index.html" class="brand">ORION <span>STUDIO</span></a>
+      <nav class="nav-links">
+        <a href="index.html" class="">INICIO</a>
+        <a href="servicios.html" class="active">SERVICIOS</a>
+        <a href="portafolio.html" class="">PORTAFOLIO</a>
+        <a href="contacto.html" class="">CONTACTO</a>
+        <a href="mis-citas.html" class="">MIS CITAS</a>
+        <a href="registrar-pago.html" class="">REGISTRAR PAGO</a>
+        <a href="reportes.html" class="">REPORTES</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="login.html" class="btn-outline">INICIAR SESIÓN</a>
+        <a href="barberos.html" class="btn-gold">AGENDAR CITA</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <section class="container">
+      <span class="eyebrow">PASO 03. AGENDA</span>
+      <h1>Reserva tu Momento</h1>
+      <p class="muted-p">Seleccione la fecha y el horario que mejor se adapte a su agenda para disfrutar de la experiencia Orion Studio.</p>
+      <div class="booking-grid" style="margin-top:2rem;">
+        <div class="panel">
+          <h3>1. Seleccionar Fecha</h3>
+          <input type="date" id="booking-date" class="input-dark" />
+          <small class="muted-p" style="display:block;margin-top:0.5rem;">Las citas solo pueden agendarse con un máximo de 30 días de antelación.</small>
+
+          <h3 style="margin-top:1.6rem;">2. Seleccionar Horario — Jornada Mañana</h3>
+          <div id="slots-morning" class="slots-grid"></div>
+
+          <h3 style="margin-top:1.6rem;">Jornada Tarde</h3>
+          <div id="slots-afternoon" class="slots-grid"></div>
+        </div>
+
+        <div class="panel">
+          <span class="eyebrow">SELECCIONADO</span>
+          <h3 id="ag-service">Corte de Autor & Ritual de Barba</h3>
+          <p class="muted-p">CON <strong id="ag-barber" class="gold-txt">KEVIN FUYA</strong></p>
+          <hr class="divider" />
+          <div class="kv-row"><span>Duración Estimada</span><strong id="ag-duration">75 MIN</strong></div>
+          <div class="kv-row"><span>Fecha</span><strong id="ag-date">2026-08-24</strong></div>
+          <div class="kv-row"><span>Horario</span><strong id="ag-time">02:30 PM</strong></div>
+          <div class="kv-row"><span>Inversión</span><strong class="gold-txt" id="ag-price">$85.000</strong></div>
+          <a href="confirmacion.html" class="btn-gold full" style="display:block;text-align:center;text-decoration:none;">CONTINUAR RESERVA →</a>
+          <a href="barberos.html" class="btn-outline full" style="display:block;text-align:center;text-decoration:none;margin-top:0.7rem;">CAMBIAR BARBERO</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="brand">ORION <span>STUDIO</span></div>
+        <p>Av. de la Elegancia 123, Distrito Creativo, Ciudad</p>
+        <p>+57 300 123 4567</p>
+      </div>
+      <div>
+        <span class="eyebrow">SÍGUENOS</span>
+        <p>@ORIONSTUDIO.CO • Instagram • Facebook</p>
+      </div>
+      <div>
+        <span class="eyebrow">LEGAL</span>
+        <p>© 2026 Orion Studio. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

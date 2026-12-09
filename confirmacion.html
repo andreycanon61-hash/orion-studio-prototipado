@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Confirmación de Cita — Orion Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="index.html" class="brand">ORION <span>STUDIO</span></a>
+      <nav class="nav-links">
+        <a href="index.html" class="">INICIO</a>
+        <a href="servicios.html" class="active">SERVICIOS</a>
+        <a href="portafolio.html" class="">PORTAFOLIO</a>
+        <a href="contacto.html" class="">CONTACTO</a>
+        <a href="mis-citas.html" class="">MIS CITAS</a>
+        <a href="registrar-pago.html" class="">REGISTRAR PAGO</a>
+        <a href="reportes.html" class="">REPORTES</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="login.html" class="btn-outline">INICIAR SESIÓN</a>
+        <a href="barberos.html" class="btn-gold">AGENDAR CITA</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <section class="container">
+      <span class="eyebrow">REVISIÓN FINAL</span>
+      <h1>Confirmación de Cita</h1>
+      <p class="muted-p">Por favor, revisa los detalles de tu reserva antes de confirmar. Orion Studio garantiza una experiencia de exclusividad y precisión.</p>
+      <div class="booking-grid" style="margin-top:2rem;">
+        <div class="panel">
+          <h3>Resumen de la Reserva</h3>
+          <div class="kv-row"><span>Servicio Seleccionado</span><strong id="conf-service">-</strong></div>
+          <div class="kv-row"><span>Barbero Especialista</span><strong id="conf-barber">-</strong></div>
+          <div class="kv-row"><span>Fecha de la Cita</span><strong id="conf-date">-</strong></div>
+          <div class="kv-row"><span>Hora de Inicio</span><strong id="conf-time">-</strong></div>
+          <div class="kv-row"><span>Duración Estimada</span><strong id="conf-duration">-</strong></div>
+          <div class="kv-row"><span>Total a Pagar (Directamente en el Studio)</span><strong class="gold-txt" id="conf-price">-</strong></div>
+          <hr class="divider" />
+          <span class="eyebrow">GARANTÍA ELITE • PUNTUALIDAD ORION</span>
+          <p class="muted-p" style="font-size:0.84rem;margin-top:0.4rem;">Política de cancelación: Puedes cancelar o reprogramar hasta 4 horas antes sin costo alguno.</p>
+        </div>
+
+        <div class="panel">
+          <h3>¿Todo Correcto?</h3>
+          <p class="muted-p">Una vez confirmada, recibirás un correo electrónico y un mensaje de texto con los detalles de tu cita y un recordatorio 24 horas antes.</p>
+          <button type="button" id="btn-finalize-booking" class="btn-gold full">CONFIRMAR MI RESERVA</button>
+          <a href="agenda.html" class="btn-outline full" style="display:block;text-align:center;text-decoration:none;margin-top:0.7rem;">MODIFICAR DETALLES</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="brand">ORION <span>STUDIO</span></div>
+        <p>Av. de la Elegancia 123, Distrito Creativo, Ciudad</p>
+        <p>+57 300 123 4567</p>
+      </div>
+      <div>
+        <span class="eyebrow">SÍGUENOS</span>
+        <p>@ORIONSTUDIO.CO • Instagram • Facebook</p>
+      </div>
+      <div>
+        <span class="eyebrow">LEGAL</span>
+        <p>© 2026 Orion Studio. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
